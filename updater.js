@@ -1,5 +1,5 @@
 window.__MAVLON_UPDATER__ = {
-  "versionCode": 2,
+  "versionCode": 3,
   "versionName": "0.1.0-beta1",
   "channel": "beta",
   "apkUrl": "https://github.com/israrxy/mavlon-updater/releases/download/v0.1.0-beta1/mavlon-0.1.0-beta1.apk",
